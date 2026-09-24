@@ -1,0 +1,26 @@
+# Ambiente Python di lab-tools (versioni verificate il 2026-09-24, Python 3.11)
+# Versioni bloccate: in ambito peritale la versione del software va dichiarata e mantenuta.
+
+# Spettrometria di massa
+matchms==0.33.1        # confronto spettri MS/MS, ricerca in libreria
+pyopenms==3.5.0        # OpenMS: feature detection, identificazione, quantificazione
+pymzml==2.6.1          # lettura file mzML
+pyteomics==5.0.1       # I/O formati MS (mzML, mzXML, MGF)
+
+# Chemioinformatica
+rdkit==2026.3.6        # strutture, analoghi, sottostrutture (classificazione NPS)
+pubchempy==1.0.5       # interrogazione PubChem (nomi, sinonimi, masse esatte, SMILES)
+
+# Dati, statistica, incertezza
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.16.3
+statsmodels==0.15.0    # regressione pesata, calibrazione
+pint==0.25.3           # unità di misura
+uncertainties==3.2.3   # propagazione dell'incertezza
+
+# Grafici e documenti
+matplotlib==3.11.2
+seaborn==0.13.2
+jupyter==1.1.1
+pyzotero==1.15.2       # accesso alla libreria Zotero
