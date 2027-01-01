@@ -11,7 +11,7 @@ chemioinformatica, farmacocinetica, validazione dei metodi e scrittura scientifi
 | `install/setup.sh` | Installazione completa su Linux/macOS (Python, R, Quarto) |
 | `install/install_R.R` | Pacchetti R (CRAN, Bioconductor, GitHub) |
 | `install/verifica.py` | Stampa le versioni installate, da allegare agli atti |
-| `.claude/skills/` | 16 skill scientifiche per Claude Code (vedi sotto) |
+| `.claude/skills/` | 16 skill scientifiche e `find-skills` per Claude Code (vedi sotto) |
 
 ## 1. Librerie (Python e R)
 
@@ -77,6 +77,10 @@ quando si lavora in questo repository.
 | scientific-writing, peer-review, scientific-critical-thinking | Articoli, revisioni, valutazione delle evidenze |
 | scientific-visualization | Figure per pubblicazione |
 | citation-management, paper-lookup, pyzotero | Bibliografia e ricerca articoli |
+
+Si aggiunge `find-skills`, per cercare e installare altre skill, tratta da
+[vercel-labs/skills](https://github.com/vercel-labs/skills) (licenza MIT,
+`find-skills/LICENSE`, commit `d39719a`).
 
 Esclusa deliberatamente: `literature-review` (installa software con `curl | bash` e invia testi
 a servizi di IA esterni, incompatibile con la riservatezza degli atti).
