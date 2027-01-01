@@ -80,7 +80,7 @@ quando si lavora in questo repository.
 
 Si aggiunge `find-skills`, per cercare e installare altre skill, tratta da
 [vercel-labs/skills](https://github.com/vercel-labs/skills) (licenza MIT,
-`find-skills/LICENSE`, commit `d39719a`).
+`find-skills/LICENSE`, commit `d39719a`), con una nota locale per l'uso nel cloud.
 
 Esclusa deliberatamente: `literature-review` (installa software con `curl | bash` e invia testi
 a servizi di IA esterni, incompatibile con la riservatezza degli atti).

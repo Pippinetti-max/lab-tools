@@ -149,3 +149,10 @@ I can still help you with this task directly! Would you like me to proceed?
 If this is something you do often, you could create your own skill:
 npx skills init my-xyz-skill
 ```
+
+## Local note (lab-tools, not part of the upstream skill)
+
+In Claude Code cloud sessions, Node does not use the network proxy by default and the
+search fails with `SKILLS_SEARCH_FAILED`. Run the CLI as
+`NODE_USE_ENV_PROXY=1 npx skills find <query>`. The host `skills.sh` must be allowed in
+the environment's network settings.
